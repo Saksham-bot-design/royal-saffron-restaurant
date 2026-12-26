@@ -4,7 +4,7 @@
 
 Welcome to **The Royal Saffron**, a sample family restaurant website serving Indian flavours, one line of code at a time.
 
-### 🍽️ [Step inside the restaurant](https://your-username.github.io/royal-saffron-restaurant/)
+### 🍽️ [Step inside the restaurant](https://saksham-bot-design.github.io/royal-saffron-restaurant/)
 
 ## 📜 Today's Courses
 
