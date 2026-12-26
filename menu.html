@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section id="menu">
+  <style>
+    #menu { max-width: 600px; margin: 30px auto; padding: 0 20px; }
+    #menu h2, #menu h3 { color: #5a0f1b; }
+    #menu h2 { text-align: center; }
+    #menu ul { list-style: none; padding: 0; }
+    #menu li { display: flex; align-items: center; gap: 10px;
+               padding: 8px 0; border-bottom: 1px dotted #ccc; }
+    #menu li[hidden] { display: none; }
+    #menu li span { margin-left: auto; }
+    #menu li::before { content: ""; width: 10px; height: 10px;
+                       border-radius: 50%; background: green; }
+    #menu li.nonveg::before { background: #c00; }
+    .filters { text-align: center; }
+    .filters button { padding: 8px 16px; cursor: pointer; }
+  </style>
+
+  <h2>Our Menu</h2>
+  <div class="filters">
+    <button onclick="filterMenu('all')">All</button>
+    <button onclick="filterMenu('veg')">Veg</button>
+    <button onclick="filterMenu('nonveg')">Non-Veg</button>
+  </div>
+
+  <h3>Starters</h3>
+  <ul>
+    <li class="veg">Saffron Paneer Tikka <span>₹495</span></li>
+    <li class="veg">Dahi Ke Kebab <span>₹445</span></li>
+    <li class="nonveg">Murgh Malai Tikka <span>₹595</span></li>
+  </ul>
+
+  <h3>Main Course</h3>
+  <ul>
+    <li class="veg">Royal Dal Makhani <span>₹525</span></li>
+    <li class="veg">Shahi Paneer <span>₹595</span></li>
+    <li class="nonveg">Butter Chicken <span>₹695</span></li>
+    <li class="veg">Saffron Veg Biryani <span>₹575</span></li>
+    <li class="nonveg">Mutton Rogan Josh <span>₹845</span></li>
+  </ul>
+
+  <h3>Breads</h3>
+  <ul>
+    <li class="veg">Butter Naan <span>₹125</span></li>
+    <li class="veg">Kesar Sheermal <span>₹165</span></li>
+  </ul>
+
+  <h3>Desserts and Drinks</h3>
+  <ul>
+    <li class="veg">Gulab Jamun with Rabri <span>₹325</span></li>
+    <li class="veg">Kesar Pista Kulfi <span>₹295</span></li>
+    <li class="veg">Royal Saffron Lassi <span>₹245</span></li>
+    <li class="veg">Masala Chai <span>₹175</span></li>
+  </ul>
+
+  <script>
+    function filterMenu(type) {
+      document.querySelectorAll('#menu li').forEach(function (item) {
+        item.hidden = type !== 'all' && !item.classList.contains(type);
+      });
+    }
+  </script>
+</section>
+<a href="index.html">Back to Home</a>
+</body>
+</html>
